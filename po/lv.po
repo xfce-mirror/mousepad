@@ -338,7 +338,7 @@ msgstr "Aizvērt šo cilni"
 #. create an unique untitled document name
 #: mousepad/mousepad-document.c:635
 msgid "Untitled"
-msgstr "Bez virsraksta"
+msgstr "Bez nosaukuma"
 
 #: mousepad/mousepad-encoding-dialog.c:168
 msgid "Other:"
