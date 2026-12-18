@@ -39,7 +39,7 @@ msgstr "Prikaz seznama možnih kodiranj za odpiranje datotek"
 msgid ""
 "Line number the cursor to position to (LINE > 0 from top, LINE < 0 from "
 "bottom)"
-msgstr "Določi številko vrstice kurozrja na (LINE > 0 od vrha, LINE < 0 od dna)"
+msgstr "Določi številko vrstice kurzorja na (VRSTICA > 0 od vrha, VRSTICA < 0 od dna)"
 
 #: mousepad/mousepad-application.c:168
 msgid "LINE"
@@ -49,7 +49,7 @@ msgstr "VRSTICA"
 msgid ""
 "Column number the cursor to position to (COLUMN >= 0 from start, COLUMN < 0 "
 "from end)"
-msgstr "Določi številko stolpca kurzorja na (COLUMN >= 0 od začetka, COLUMN < 0 od konca)"
+msgstr "Določi številko stolpca kurzorja na (STOLPEC >= 0 od začetka, STOLPEC < 0 od konca)"
 
 #: mousepad/mousepad-application.c:173
 msgid "COLUMN"
