@@ -396,7 +396,6 @@ mousepad_application_init (MousepadApplication *application)
 
   /* default application name */
   g_set_application_name (_(MOUSEPAD_NAME));
-  g_set_prgname (MOUSEPAD_ID);
 
   /* use the Mousepad icon as default for new windows */
   gtk_window_set_default_icon_name (MOUSEPAD_ID);
@@ -460,6 +459,11 @@ mousepad_application_handle_local_options (GApplication *gapplication,
   MousepadEncoding encoding;
   GApplicationFlags flags;
   GError *error = NULL;
+
+  /* set program name here instead of _init(), so --help option uses the binary name
+   * when doing this here, we also need to call gdk_set_program_class () */
+  g_set_prgname (MOUSEPAD_ID);
+  gdk_set_program_class (MOUSEPAD_ID);
 
   if (g_variant_dict_contains (options, "version"))
     {
