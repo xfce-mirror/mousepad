@@ -21,7 +21,7 @@ msgstr ""
 msgid ""
 "Encoding to be used to open files (leave empty to open files in the encoding"
 " dialog)"
-msgstr "Cōdificātiō adhibenda ad plicās aperiendās (relinque vacuum ut plicās per dialōgum cōdificātiōnis aperiās)"
+msgstr "Cōdificātiō adhibenda ad plicās aperiendās (relinque vacuum ut plicās per dialogum cōdificātiōnis aperiās)"
 
 #: mousepad/mousepad-application.c:159
 msgid "ENCODING"
@@ -35,25 +35,25 @@ msgstr "Ostende indicem cōdificātiōnum possibilium ad plicās aperiendās"
 msgid ""
 "Line number the cursor to position to (LINE > 0 from top, LINE < 0 from "
 "bottom)"
-msgstr "Numerus līneae ad quam cursor pōnendus est (LINEA > 0 ā summō, LINEA < 0 ab īmō)"
+msgstr "Numerus līneae ad quam cursor pōnendus est (LĪNEA > 0 ā summō, LĪNEA < 0 ab īmō)"
 
 #: mousepad/mousepad-application.c:168
 msgid "LINE"
-msgstr "LINEA"
+msgstr "LĪNEA"
 
 #: mousepad/mousepad-application.c:172
 msgid ""
 "Column number the cursor to position to (COLUMN >= 0 from start, COLUMN < 0 "
 "from end)"
-msgstr "Numerus columni ad quam cursor pōnendus est (COLUMNUS >0 0 ā initiō, COLUMNUS < 0 ab ultimō)"
+msgstr "Numerus columnae ad quam cursor pōnendus est (COLUMNA >= 0 ab initiō, COLUMNA < 0 ā fīne)"
 
 #: mousepad/mousepad-application.c:173
 msgid "COLUMN"
-msgstr "COLUMNUS"
+msgstr "COLUMNA"
 
 #: mousepad/mousepad-application.c:177
 msgid "Open the preferences dialog"
-msgstr "Aperī dialōgum praeferentiārum"
+msgstr "Aperī dialogum optiōnum"
 
 #: mousepad/mousepad-application.c:181
 msgid "Do not register with the D-BUS session message bus"
@@ -61,11 +61,11 @@ msgstr "Nōlī tē īnscrībere apud magistrāle nūntiōrum sessiōnis D-Bus"
 
 #: mousepad/mousepad-application.c:185
 msgid "Quit a running Mousepad primary instance"
-msgstr "Exī ē prōcessū prīncipālī Mousepad quī currit"
+msgstr "Siste prōcessum prīncipālem Mousepad quī currit"
 
 #: mousepad/mousepad-application.c:189
 msgid "Print version information and exit"
-msgstr "Ostende īnfōrmātiōnem dē versiōne et exī"
+msgstr "Ostende infōrmātiōnem dē versiōne et exī"
 
 #: mousepad/mousepad-application.c:193
 msgid "[FILES...]"
@@ -87,12 +87,12 @@ msgstr "MODUS"
 
 #: mousepad/mousepad-application.c:468
 msgid "The Mousepad developers. All rights reserved."
-msgstr "Grex prōgrammātōrum Mousepad. Omnia iūra reservāta sunt."
+msgstr "Grex programmātōrum Mousepad. Omnia iūra reservāta sunt."
 
 #: mousepad/mousepad-application.c:469
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Quaesō, vitia ad <%s> nūntiā."
+msgstr "Quaesō, menda ad <%s> nūntiā."
 
 #: mousepad/mousepad-application.c:1577
 #, c-format
@@ -110,7 +110,7 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 #. display an error message to the user
 #: mousepad/mousepad-dialogs.c:123
 msgid "Failed to open the documentation browser"
-msgstr "Nāvigātrum documentōrum aperire nōn potuit"
+msgstr "Nāvigātrum documentōrum aperīrī nōn potuit"
 
 #. build dialog
 #: mousepad/mousepad-dialogs.c:139
@@ -129,11 +129,11 @@ msgstr "_Trānsī ad"
 
 #: mousepad/mousepad-dialogs.c:259
 msgid "_Line number:"
-msgstr "Numerus _Lineae:"
+msgstr "Numerus _līneae:"
 
 #: mousepad/mousepad-dialogs.c:279
 msgid "C_olumn number:"
-msgstr "Numerus C_olumni:"
+msgstr "Numerus c_olumnae:"
 
 #: mousepad/mousepad-dialogs.c:339
 msgid "Remove all entries from the documents history?"
@@ -142,7 +142,7 @@ msgstr "Vīsne omnēs ingressūs ex historiā documentōrum removēre?"
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:343
 msgid "Clear Documents History"
-msgstr "Aperī historiam documentōrum"
+msgstr "Purgā historiam documentōrum"
 
 #: mousepad/mousepad-dialogs.c:349
 msgid ""
@@ -156,7 +156,7 @@ msgstr "Pur_gā"
 
 #: mousepad/mousepad-dialogs.c:382
 msgid "Do you want to save the changes before closing?"
-msgstr "Vīsne servare mūtātiōnēs antequam claudere?"
+msgstr "Vīsne mūtātiōnēs servāre antequam claudās?"
 
 #: mousepad/mousepad-dialogs.c:384
 msgid "The document is read-only, do you want to save it as another file?"
@@ -165,11 +165,11 @@ msgstr "Documentum tantum legī potest. Vīsne id in aliā plicā servāre?"
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:392 mousepad/mousepad-dialogs.c:532
 msgid "Save Changes"
-msgstr "Serva Mūtātiōnēs"
+msgstr "Servā mūtātiōnēs"
 
 #: mousepad/mousepad-dialogs.c:402
 msgid "_Don't Save"
-msgstr "_Noli servare"
+msgstr "_Nōlī servāre"
 
 #: mousepad/mousepad-dialogs.c:408
 msgid ""
@@ -194,7 +194,7 @@ msgstr "Sī documentum servās, omnēs mūtātiōnēs extrīnsecus factae āmitt
 msgid ""
 "The document has been externally modified. Do you want to reload it from "
 "disk?"
-msgstr "Documentum extrīnsecus mūtātum est. Vīsne id ex discō rēleges?"
+msgstr "Documentum extrīnsecus mūtātum est. Vīsne id ex discō iterum legere?"
 
 #: mousepad/mousepad-dialogs.c:469
 msgid "You have unsaved changes. If you revert the file, they will be lost."
@@ -236,15 +236,15 @@ msgstr "Sī nōn, omnia haec data āmittentur."
 
 #: mousepad/mousepad-dialogs.c:863
 msgid "Please select a file"
-msgstr "Quaeso sēlige plicam"
+msgstr "Quaesō, sēlige plicam"
 
 #: mousepad/mousepad-dialogs.c:906
 msgid "Failed to prepare the temporary file for encoding tests"
-msgstr "Plica temporāria ad probās cōdificātiōnis parārī nōn potuit"
+msgstr "Plica temporāria ad probātiōnēs cōdificātiōnis parārī nōn potuit"
 
 #: mousepad/mousepad-dialogs.c:969 mousepad/mousepad-dialogs.c:1042
 msgid "Open encoding dialog"
-msgstr "Aperī dialogum cōdificātae"
+msgstr "Aperī dialogum cōdificātiōnis"
 
 #: mousepad/mousepad-dialogs.c:971
 msgid "Go back to shorten list"
@@ -265,7 +265,7 @@ msgstr "Ostende omnēs cōdificātiōnēs"
 
 #: mousepad/mousepad-dialogs.c:1126
 msgid "Text Files"
-msgstr "Textūs Plicārum"
+msgstr "Plicae textūs"
 
 #: mousepad/mousepad-dialogs.c:1132
 msgid "All Files"
@@ -279,12 +279,12 @@ msgstr "Servā tamquam"
 #. create new file chooser dialog
 #: mousepad/mousepad-dialogs.c:1226
 msgid "Open File"
-msgstr "Aperi plicam"
+msgstr "Aperī plicam"
 
 #. add button
 #: mousepad/mousepad-dialogs.c:1234
 msgid "_Open"
-msgstr "_Aperi"
+msgstr "_Aperī"
 
 #. create new font chooser dialog
 #: mousepad/mousepad-dialogs.c:1288
@@ -294,11 +294,11 @@ msgstr "Sēlige typum Mousepad"
 #. error dialog messages
 #: mousepad/mousepad-dialogs.h:28
 msgid "Failed to open the document"
-msgstr "Documentum aperiri nōn potuit"
+msgstr "Documentum aperīrī nōn potuit"
 
 #: mousepad/mousepad-dialogs.h:29
 msgid "Failed to save the document"
-msgstr "Documentum servari nōn potuit"
+msgstr "Documentum servārī nōn potuit"
 
 #: mousepad/mousepad-dialogs.h:30
 msgid "Unsupported character set"
@@ -345,7 +345,7 @@ msgstr "Alia:"
 
 #: mousepad/mousepad-encoding-dialog.c:193
 msgid "Checking encodings..."
-msgstr "Inspectā cōdificātiōnēs..."
+msgstr "Cōdificātiōnēs probantur..."
 
 #: mousepad/mousepad-encoding-dialog.c:297
 #, c-format
@@ -356,11 +356,11 @@ msgstr "%s (%s, deficit)"
 #: mousepad/mousepad-encoding-dialog.c:353
 #, c-format
 msgid "%s (%s, partial)"
-msgstr "%s (%s, pars)"
+msgstr "%s (%s, partim valida)"
 
 #: mousepad/mousepad-encoding-dialog.c:427
 msgid "Other (partial):"
-msgstr "Alia (pars):"
+msgstr "Aliae (partim validae):"
 
 #: mousepad/mousepad-encoding-dialog.c:438
 msgid "Other valid encodings were found, please choose below."
@@ -368,11 +368,11 @@ msgstr "Aliae cōdificātiōnēs validae inventae sunt. Quaesō, sēlige īnfrā
 
 #: mousepad/mousepad-encoding-dialog.c:440
 msgid "Other partially valid encodings were found, please choose below."
-msgstr "Aliae partēs cōdificātiōnēs validae inventae sunt. Quaesō, sēlige īnfrā."
+msgstr "Aliae cōdificātiōnēs partim validae inventae sunt. Quaesō, sēlige īnfrā."
 
 #: mousepad/mousepad-encoding-dialog.c:476
 msgid "No other valid encoding was found."
-msgstr "Nūllae cōdificātiōnēs validae inventae sunt."
+msgstr "Nūlla alia cōdificātiō valida inventa est."
 
 #. dialog title
 #: mousepad/mousepad-encoding-dialog.c:683
@@ -388,7 +388,7 @@ msgstr "Documentum %s invalidum est."
 #. west european
 #: mousepad/mousepad-encoding.c:38
 msgid "Celtic"
-msgstr "Celtic"
+msgstr "Celtica"
 
 #: mousepad/mousepad-encoding.c:39 mousepad/mousepad-encoding.c:40
 msgid "Greek"
@@ -454,7 +454,7 @@ msgstr "Hebraica Vīsuālis"
 #. asian
 #: mousepad/mousepad-encoding.c:74
 msgid "Armenian"
-msgstr "Armenia"
+msgstr "Armeniaca"
 
 #: mousepad/mousepad-encoding.c:75
 msgid "Georgian"
@@ -510,7 +510,7 @@ msgstr "Praedēsignāta"
 
 #: mousepad/mousepad-encoding.h:24
 msgid "System"
-msgstr "Systema"
+msgstr "Systēma"
 
 #: mousepad/mousepad-encoding.h:25
 msgid "History"
@@ -522,7 +522,7 @@ msgstr "Seriēs octetōrum mendōsa in ingressū conversiōnis"
 
 #: mousepad/mousepad-history.c:353
 msgid "Failed to clear the recent history"
-msgstr "Historiam nūper purgare nōn potuit"
+msgstr "Historia recens purgārī nōn potuit"
 
 #: mousepad/mousepad-history.c:1351
 msgid "No clipboard data"
@@ -531,12 +531,12 @@ msgstr "Nūlla data in latibulō"
 #. setup the window properties
 #: mousepad/mousepad-prefs-dialog.c:642 org.xfce.mousepad.desktop.in:18
 msgid "Mousepad Preferences"
-msgstr "Praefērentiae Mousepad"
+msgstr "Optiōnēs Mousepad"
 
 #. set a custom tab label
 #: mousepad/mousepad-print.c:120
 msgid "Document Settings"
-msgstr "Optiōnēs Documenti"
+msgstr "Optiōnēs documentī"
 
 #: mousepad/mousepad-print.c:568
 msgid "Appearance"
@@ -544,11 +544,11 @@ msgstr "Aspectus"
 
 #: mousepad/mousepad-print.c:582
 msgid "Print page _headers"
-msgstr "Ostende titulus paginae"
+msgstr "Imprime _titulōs pāginārum"
 
 #: mousepad/mousepad-print.c:589
 msgid "Print _line numbers"
-msgstr "Ostende numerōs lineae"
+msgstr "Imprime numerōs _līneārum"
 
 #: mousepad/mousepad-print.c:606
 msgid "Numbering interval:"
@@ -583,7 +583,7 @@ msgstr "Corpus:"
 
 #: mousepad/mousepad-print.c:689
 msgid "Line numbers:"
-msgstr "Numeri Lineae:"
+msgstr "Numerī līneārum:"
 
 #: mousepad/mousepad-replace-dialog.c:169
 msgid "_Replace All"
@@ -611,7 +611,7 @@ msgstr "_Claude"
 
 #: mousepad/mousepad-replace-dialog.c:289
 msgid "_Search for:"
-msgstr "_Quaere prō:"
+msgstr "_Quaere:"
 
 #: mousepad/mousepad-replace-dialog.c:323
 msgid "Replace _with:"
@@ -619,7 +619,7 @@ msgstr "Substitue _cum:"
 
 #: mousepad/mousepad-replace-dialog.c:345
 msgid "Search _direction:"
-msgstr "_Dīrectiō quaestiōnis:"
+msgstr "_Dīrectiō quaesītiōnis:"
 
 #: mousepad/mousepad-replace-dialog.c:354
 msgid "Up"
@@ -627,12 +627,12 @@ msgstr "Sūrsum"
 
 #: mousepad/mousepad-replace-dialog.c:355
 msgid "Down"
-msgstr "Deorsum"
+msgstr "Dēorsum"
 
 #. wrap around
 #: mousepad/mousepad-replace-dialog.c:364
 msgid "_Wrap around"
-msgstr "_Textum ad līneam sequentem trānsīre"
+msgstr "_Perge ab alterō fīne"
 
 #. case sensitive
 #. check button for case sensitive, including the proxy menu item
@@ -646,7 +646,7 @@ msgstr "Distingue litterās _maiusculās et minusculās"
 #: mousepad/mousepad-replace-dialog.c:380 mousepad/mousepad-search-bar.c:300
 #: mousepad/mousepad-search-bar.c:308
 msgid "_Match whole word"
-msgstr "Quaere verba integra tantum"
+msgstr "Quaere _verba integra tantum"
 
 #. enable regex search
 #. check button for enabling regex, including the proxy menu item
@@ -669,7 +669,7 @@ msgstr "Documentum"
 
 #: mousepad/mousepad-replace-dialog.c:410
 msgid "All Documents"
-msgstr "Omnēs Documenti"
+msgstr "Omnia documenta"
 
 #: mousepad/mousepad-replace-dialog.c:615 mousepad/mousepad-search-bar.c:470
 #, c-format
@@ -687,16 +687,16 @@ msgstr[1] "%d congruunt"
 
 #: mousepad/mousepad-statusbar.c:121
 msgid "Choose a filetype"
-msgstr "Sēlige genum plicae"
+msgstr "Sēlige genus plicae"
 
 #. language/filetype
 #: mousepad/mousepad-statusbar.c:127 mousepad/mousepad-statusbar.c:275
 msgid "Filetype: None"
-msgstr "Genus Plicae: Nūllus"
+msgstr "Genus plicae: nūllum"
 
 #: mousepad/mousepad-statusbar.c:160
 msgid "Toggle the overwrite mode"
-msgstr "Suprāscrībe aut insere"
+msgstr "Alternā modum suprāscrībendī"
 
 #. overwrite label
 #: mousepad/mousepad-statusbar.c:166
@@ -706,12 +706,12 @@ msgstr "OVR"
 #: mousepad/mousepad-statusbar.c:241
 #, c-format
 msgid "Line: %d Column: %d Selection: %d"
-msgstr "Linea: %d Columnus: %d Selectiō: %d"
+msgstr "Līnea: %d Columna: %d Sēlēctiō: %d"
 
 #: mousepad/mousepad-statusbar.c:244
 #, c-format
 msgid "Line: %d Column: %d"
-msgstr "Linea: %d Columnus: %d"
+msgstr "Līnea: %d Columna: %d"
 
 #: mousepad/mousepad-statusbar.c:278
 #, c-format
@@ -725,7 +725,7 @@ msgstr "Monitum: ūsōre root ūteris. Systēmatī tuō nocēre potes."
 
 #: mousepad/mousepad-window.c:2492
 msgid "Read Only"
-msgstr "Legere tantum"
+msgstr "Legī tantum"
 
 #: mousepad/mousepad-window.c:2496
 msgid "Viewer Mode"
@@ -748,7 +748,7 @@ msgstr "Nūllae plicae exemplārium inventae sunt in\n'%s'"
 msgid ""
 "Missing Templates directory\n"
 "'%s'"
-msgstr "Directorium exemplārium '%s' \nadest"
+msgstr "Directōrium exemplārium deest\n'%s'"
 
 #. create suitable text label for the "Other" menu
 #: mousepad/mousepad-window.c:3698
@@ -762,7 +762,7 @@ msgstr "A_lia..."
 
 #: mousepad/mousepad-window.c:3807
 msgid "Revert to the saved version of the file"
-msgstr "Restitute servatam versiōnem plicae"
+msgstr "Restitue servātam versiōnem plicae"
 
 #: mousepad/mousepad-window.c:3813 mousepad/resources/gtk/menus-common.ui:73
 msgid "Reload file from disk"
@@ -774,26 +774,26 @@ msgstr "Exī ex modō plēnī scrīniī"
 
 #: mousepad/mousepad-window.c:3824 mousepad/resources/gtk/menus-common.ui:187
 msgid "Make the window fullscreen"
-msgstr "Fac plēnum scrīnium"
+msgstr "Fenestram per tōtum scrīnium ostende"
 
 #: mousepad/mousepad-window.c:4066
 #, c-format
 msgid "Open '%s'"
-msgstr "Aperi '%s'"
+msgstr "Aperī '%s'"
 
 #: mousepad/mousepad-window.c:4097
 msgid "No items found"
-msgstr "Nūllae rēs invenitur"
+msgstr "Nūllae rēs inventae sunt"
 
 #: mousepad/mousepad-window.c:4097
 msgid "History disabled"
-msgstr "Historia nōn ācŧivosa est"
+msgstr "Historia vetita est"
 
 #. set error message
 #: mousepad/mousepad-window.c:4466
 #, c-format
 msgid "Templates should be %s valid"
-msgstr "Exemplari '%s' validōs debet"
+msgstr "Exemplāria in %s valida esse dēbent"
 
 #. set error message
 #: mousepad/mousepad-window.c:4472
@@ -803,17 +803,17 @@ msgstr "Exemplar legere nōn potuit"
 #. set error message
 #: mousepad/mousepad-window.c:4477
 msgid "Loading the template failed"
-msgstr "Exemplar legere nōn potuit"
+msgstr "Exemplar legī nōn potuit"
 
 #. show the error
 #: mousepad/mousepad-window.c:4924
 msgid "Failed to reload the document"
-msgstr "Documentum relegere nōn potuit"
+msgstr "Documentum iterum legī nōn potuit"
 
 #. show the error
 #: mousepad/mousepad-window.c:4959
 msgid "Failed to print the document"
-msgstr "Documentum opressire nōn potuit"
+msgstr "Documentum imprimī nōn potuit"
 
 #: mousepad/resources/gtk/menus.ui:19
 msgid "_File"
@@ -837,27 +837,27 @@ msgstr "Novum ex exe_mplārī"
 
 #: mousepad/resources/gtk/menus.ui:33
 msgid "Create a new document from a template"
-msgstr "Creā novum documentum ex exemplar"
+msgstr "Creā novum documentum ex exemplārī"
 
 #: mousepad/resources/gtk/menus.ui:43
 msgid "Op_en Recent"
-msgstr "Aperī nuperum"
+msgstr "Aperī plicam _recentem"
 
 #: mousepad/resources/gtk/menus.ui:44
 msgid "Open a recently used file"
-msgstr "Aperī nuper adhbitam plicam"
+msgstr "Aperī plicam nūper adhibitam"
 
 #: mousepad/resources/gtk/menus.ui:50
 msgid "Clear _History"
-msgstr "Purga _Historiam"
+msgstr "Purgā _historiam"
 
 #: mousepad/resources/gtk/menus.ui:51
 msgid "Clear the recently used files history"
-msgstr "Purgā historiam rērum nūper adhibitārum"
+msgstr "Purgā historiam plicārum nūper adhibitārum"
 
 #: mousepad/resources/gtk/menus.ui:68
 msgid "Save A_ll"
-msgstr "Servā o_mnēs"
+msgstr "Servā o_mnia"
 
 #: mousepad/resources/gtk/menus.ui:69
 msgid "Save all document in this window"
@@ -881,11 +881,11 @@ msgstr "Claude hanc fenestram"
 
 #: mousepad/resources/gtk/menus.ui:102
 msgid "_Quit"
-msgstr "_Exi"
+msgstr "_Exī"
 
 #: mousepad/resources/gtk/menus.ui:103
 msgid "Quit Mousepad"
-msgstr "Exi Mousepad"
+msgstr "Exī ē Mousepad"
 
 #: mousepad/resources/gtk/menus.ui:111
 msgid "_Edit"
@@ -893,15 +893,15 @@ msgstr "_Mūtā"
 
 #: mousepad/resources/gtk/menus.ui:112
 msgid "Edit menu"
-msgstr "Mūtā indicem"
+msgstr "Index mūtātiōnum"
 
 #: mousepad/resources/gtk/menus.ui:130
 msgid "Preferences..."
-msgstr "Praefērentiae..."
+msgstr "Optiōnēs..."
 
 #: mousepad/resources/gtk/menus.ui:131
 msgid "Show the preferences dialog"
-msgstr "Ostende dialōgum praeferentiārum"
+msgstr "Ostende dialogum optiōnum"
 
 #: mousepad/resources/gtk/menus.ui:139
 msgid "_Search"
@@ -909,11 +909,11 @@ msgstr "_Quaere"
 
 #: mousepad/resources/gtk/menus.ui:140
 msgid "Search menu"
-msgstr "Quaere indicem"
+msgstr "Index quaesītiōnis"
 
 #: mousepad/resources/gtk/menus.ui:147
 msgid "Find _Next"
-msgstr "Quaere proximum"
+msgstr "Quaere _proximum"
 
 #: mousepad/resources/gtk/menus.ui:148
 msgid "Search forwards for the same text"
@@ -921,7 +921,7 @@ msgstr "Quaere eundem textum prōrsus"
 
 #: mousepad/resources/gtk/menus.ui:152
 msgid "Find _Previous"
-msgstr "Quaere retrōsum"
+msgstr "Quaere _priōrem"
 
 #: mousepad/resources/gtk/menus.ui:153
 msgid "Search backwards for the same text"
@@ -933,15 +933,15 @@ msgstr "Quaere _dum scrībis"
 
 #: mousepad/resources/gtk/menus.ui:164
 msgid "Automatically select the search result and scroll the view"
-msgstr "Automāticē sēlige exitum quaestiōnis et volve aspectum"
+msgstr "Sēlige sponte exitum quaesītiōnis et volve aspectum"
 
 #: mousepad/resources/gtk/menus.ui:168
 msgid "Highlight _All"
-msgstr "Illūstrā _Omnēs"
+msgstr "Illūstrā _omnia"
 
 #: mousepad/resources/gtk/menus.ui:169
 msgid "Highlight the search matches"
-msgstr "Illūstrā quae quaestiōnī congruunt"
+msgstr "Illūstrā quae quaesītiōnī congruunt"
 
 #: mousepad/resources/gtk/menus.ui:183
 msgid "_View"
@@ -949,15 +949,15 @@ msgstr "_Aspectus"
 
 #: mousepad/resources/gtk/menus.ui:184
 msgid "View menu"
-msgstr "Index aspecti"
+msgstr "Index aspectūs"
 
 #: mousepad/resources/gtk/menus.ui:187
 msgid "Select F_ont..."
-msgstr "Sēlige T_ypus..."
+msgstr "Sēlige t_ypum..."
 
 #: mousepad/resources/gtk/menus.ui:188
 msgid "Change the editor font"
-msgstr "Mūtā ēditōrium typi"
+msgstr "Mūtā typum ēditōriī"
 
 #: mousepad/resources/gtk/menus.ui:195
 msgid "_Color Scheme"
@@ -965,7 +965,7 @@ msgstr "_Thēma colōrum"
 
 #: mousepad/resources/gtk/menus.ui:196
 msgid "Color scheme to use for the text view"
-msgstr "Thema colōrum adhibendum ad textum ostendendum"
+msgstr "Thēma colōrum adhibendum ad textum ostendendum"
 
 #: mousepad/resources/gtk/menus.ui:199
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:120
@@ -974,16 +974,16 @@ msgstr "Nūllum"
 
 #: mousepad/resources/gtk/menus.ui:200
 msgid "No style scheme"
-msgstr "Nūllum thema fōrmae"
+msgstr "Nūllum thēma fōrmae"
 
 #: mousepad/resources/gtk/menus.ui:209
 msgid "Line N_umbers"
-msgstr "Numeri Lineae"
+msgstr "Numerī _līneārum"
 
 #: mousepad/resources/gtk/menus.ui:210
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:244
 msgid "Show line numbers"
-msgstr "Ostende Numerōs lineae"
+msgstr "Ostende numerōs līneārum"
 
 #: mousepad/resources/gtk/menus.ui:216 mousepad/resources/gtk/menus.ui:445
 msgid "_Menubar"
@@ -999,7 +999,7 @@ msgstr "_Saeptum instrūmentōrum"
 
 #: mousepad/resources/gtk/menus.ui:222
 msgid "Change the visibility of the toolbar"
-msgstr "Ostende aut cēlā saeptum instrumentōrum"
+msgstr "Ostende aut cēlā saeptum īnstrūmentōrum"
 
 #: mousepad/resources/gtk/menus.ui:226
 msgid "St_atusbar"
@@ -1027,7 +1027,7 @@ msgstr "Permitte aut vetā textum ad līneam sequentem inter verba tantum trāns
 
 #: mousepad/resources/gtk/menus.ui:250
 msgid "_Auto Indent"
-msgstr "Automāticē incipe eōdem spatiō initiālī"
+msgstr "_Spatium initiāle automāticum"
 
 #: mousepad/resources/gtk/menus.ui:251
 msgid "Auto indent a new line"
@@ -1035,7 +1035,7 @@ msgstr "Automāticē incipe novam līneam eōdem spatiō initiālī"
 
 #: mousepad/resources/gtk/menus.ui:255
 msgid "Tab _Size"
-msgstr "Magnitūdiō tabulātiōnīs"
+msgstr "Magnitūdō _tabulātiōnis"
 
 #: mousepad/resources/gtk/menus.ui:256
 msgid "The number of space characters for a tabulation"
@@ -1043,19 +1043,19 @@ msgstr "Numerus spatiōrum prō tabulātiōne"
 
 #: mousepad/resources/gtk/menus.ui:260
 msgid "Two spaces"
-msgstr "Duo Spatiī"
+msgstr "Duo spatia"
 
 #: mousepad/resources/gtk/menus.ui:266
 msgid "Three spaces"
-msgstr "Trēs Spatiī"
+msgstr "Tria spatia"
 
 #: mousepad/resources/gtk/menus.ui:272
 msgid "Four spaces"
-msgstr "Quattor Spatiī"
+msgstr "Quattuor spatia"
 
 #: mousepad/resources/gtk/menus.ui:278
 msgid "Eight spaces"
-msgstr "Octo Spatiī"
+msgstr "Octō spatia"
 
 #: mousepad/resources/gtk/menus.ui:283
 msgid "Other..."
@@ -1063,15 +1063,15 @@ msgstr "Alia..."
 
 #: mousepad/resources/gtk/menus.ui:284
 msgid "Set custom tab size"
-msgstr "Constitue tabulatiōnem lingulārum ad abitrium"
+msgstr "Cōnstitue magnitūdinem tabulātiōnis ad arbitrium"
 
 #: mousepad/resources/gtk/menus.ui:291
 msgid "Insert _Spaces"
-msgstr "Īnsere _spatiōs"
+msgstr "Īnsere _spatia"
 
 #: mousepad/resources/gtk/menus.ui:292
 msgid "Insert spaces when the tab button is pressed"
-msgstr "Īnsere _spatiōs cum bullā tabulātiōnīs prēmēs"
+msgstr "Īnsere spatia cum clāvem Tab premis"
 
 #: mousepad/resources/gtk/menus.ui:300
 msgid "_Filetype"
@@ -1079,7 +1079,7 @@ msgstr "_Genus Plicae"
 
 #: mousepad/resources/gtk/menus.ui:301
 msgid "Language to use for syntax highlighting"
-msgstr "Lingua ahibere cum illustrā syntaxō"
+msgstr "Lingua adhibenda ad illūstrātiōnem syntaxis"
 
 #: mousepad/resources/gtk/menus.ui:304
 msgid "Plain Text"
@@ -1087,7 +1087,7 @@ msgstr "Textus simplex"
 
 #: mousepad/resources/gtk/menus.ui:305
 msgid "No filetype"
-msgstr "Nūllus genus plicae"
+msgstr "Nūllum genus plicae"
 
 #: mousepad/resources/gtk/menus.ui:314
 msgid "Line E_nding"
@@ -1095,7 +1095,7 @@ msgstr "Fīnis lī_neae"
 
 #: mousepad/resources/gtk/menus.ui:315
 msgid "Character(s) to use as end of line"
-msgstr "Litera(e) adhibere ut lineae fīnis"
+msgstr "Characterēs ad fīnem līneae adhibendī"
 
 #: mousepad/resources/gtk/menus.ui:318
 msgid "Set the line ending of the document to Unix (LF)"
@@ -1123,11 +1123,11 @@ msgstr "Modus _legendī"
 
 #: mousepad/resources/gtk/menus.ui:344
 msgid "Disallow modifications via keyboard / mouse"
-msgstr "Prohibe mūtātionēs per clavituriam / murem"
+msgstr "Vetā mūtātiōnēs per clāviātūram / mūrem"
 
 #: mousepad/resources/gtk/menus.ui:350
 msgid "_Previous Tab"
-msgstr "Plica _Prior"
+msgstr "Lingula _prior"
 
 #: mousepad/resources/gtk/menus.ui:351
 msgid "Select the previous tab"
@@ -1183,7 +1183,7 @@ msgstr "Aperī plicam"
 
 #: mousepad/resources/gtk/menus-common.ui:55
 msgid "Save the current document"
-msgstr "Servā prasēns documentum"
+msgstr "Servā praesēns documentum"
 
 #: mousepad/resources/gtk/menus-common.ui:63
 msgid "Save _As..."
@@ -1191,11 +1191,11 @@ msgstr "Servā _Tamquam..."
 
 #: mousepad/resources/gtk/menus-common.ui:64
 msgid "Save current document as another file"
-msgstr "Servā prasēns documentum ad aliam plicam"
+msgstr "Servā praesēns documentum in aliā plicā"
 
 #: mousepad/resources/gtk/menus-common.ui:82
 msgid "_Detach Tab"
-msgstr "_Solvē Lingualam"
+msgstr "Sē_parā lingulam"
 
 #: mousepad/resources/gtk/menus-common.ui:83
 msgid "Move the current document to a new window"
@@ -1203,7 +1203,7 @@ msgstr "Movē praesēns documentum ad novam fenestram"
 
 #: mousepad/resources/gtk/menus-common.ui:90
 msgid "Close _Tab"
-msgstr "Claude _Lingualam"
+msgstr "Claude _lingulam"
 
 #: mousepad/resources/gtk/menus-common.ui:91
 msgid "Close the current document"
@@ -1215,15 +1215,15 @@ msgstr "_Revocā"
 
 #: mousepad/resources/gtk/menus-common.ui:102
 msgid "Undo the last action"
-msgstr "Revocā ultimum actiōnem"
+msgstr "Revocā ultimam actiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:110
 msgid "_Redo"
-msgstr "_Refac"
+msgstr "Iterum _fac"
 
 #: mousepad/resources/gtk/menus-common.ui:111
 msgid "Redo the last undone action"
-msgstr "Refac ultimam actiōnem revocātam"
+msgstr "Iterum fac ultimam actiōnem revocātam"
 
 #: mousepad/resources/gtk/menus-common.ui:119
 msgid "Cu_t"
@@ -1243,11 +1243,11 @@ msgstr "Duplicā sēlēctiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:137
 msgid "_Paste"
-msgstr "_Īnsere"
+msgstr "_Inclūde"
 
 #: mousepad/resources/gtk/menus-common.ui:138
 msgid "Paste the clipboard"
-msgstr "Īnsere latibulum"
+msgstr "Inclūde textum latibulī"
 
 #: mousepad/resources/gtk/menus-common.ui:146
 msgid "Select _All"
@@ -1255,7 +1255,7 @@ msgstr "Sēlige omni_a"
 
 #: mousepad/resources/gtk/menus-common.ui:147
 msgid "Select the text in the entire document"
-msgstr "Sēlige textus in totō documentō"
+msgstr "Sēlige textum in totō documentō"
 
 #: mousepad/resources/gtk/menus-common.ui:158
 msgid "Search for text"
@@ -1267,7 +1267,7 @@ msgstr "Quaere et Subs_titue..."
 
 #: mousepad/resources/gtk/menus-common.ui:167
 msgid "Search for and replace text"
-msgstr "Quaere et Substitue textūs"
+msgstr "Quaere et substitue textum"
 
 #: mousepad/resources/gtk/menus-common.ui:175
 msgid "_Go to..."
@@ -1279,31 +1279,31 @@ msgstr "Ī ad certum locum in documentō"
 
 #: mousepad/resources/gtk/menus-common.ui:186
 msgid "_Fullscreen"
-msgstr "Plēnum scrīnium"
+msgstr "_Plēnum scrīnium"
 
 #: mousepad/resources/gtk/menus-common.ui:235
 msgid "Paste _Special"
-msgstr "Īnsere _speciāliter"
+msgstr "Inclūde _speciāliter"
 
 #: mousepad/resources/gtk/menus-common.ui:236
 msgid "Paste the clipboard in a special way"
-msgstr "Īnsere latibulum in viā speciāliter"
+msgstr "Inclūde textum latibulī modō speciālī"
 
 #: mousepad/resources/gtk/menus-common.ui:238
 msgid "Paste from _History"
-msgstr "Īnsere ex historiā"
+msgstr "Inclūde ex _historiā"
 
 #: mousepad/resources/gtk/menus-common.ui:239
 msgid "Paste from the clipboard history"
-msgstr "Īnsere ex historiā latibulī"
+msgstr "Inclūde ex historiā latibulī"
 
 #: mousepad/resources/gtk/menus-common.ui:243
 msgid "Paste as _Column"
-msgstr "Īnsere ut columnus"
+msgstr "Inclūde ut _columnam"
 
 #: mousepad/resources/gtk/menus-common.ui:244
 msgid "Paste the clipboard text into a column"
-msgstr "Īnswere textum latibulī in columnō"
+msgstr "Inclūde textum latibulī in columnā"
 
 #: mousepad/resources/gtk/menus-common.ui:249
 msgid "_Delete Selection"
@@ -1311,7 +1311,7 @@ msgstr "_Dēlē Sēlēctiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:250
 msgid "Delete the current selection"
-msgstr "Dēlē praesēns sēlēctiōnem"
+msgstr "Dēlē praesentem sēlēctiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:255
 msgid "Delete _Line"
@@ -1319,7 +1319,7 @@ msgstr "Dēlē _Lineam"
 
 #: mousepad/resources/gtk/menus-common.ui:256
 msgid "Delete the current line"
-msgstr "Dēlē praesēns lineam"
+msgstr "Dēlē praesentem līneam"
 
 #: mousepad/resources/gtk/menus-common.ui:263
 msgid "Conve_rt"
@@ -1327,7 +1327,7 @@ msgstr "Conve_rte"
 
 #: mousepad/resources/gtk/menus-common.ui:264
 msgid "Convert text in different ways"
-msgstr "Converte textum variīs modīs."
+msgstr "Converte textum variīs modīs"
 
 #: mousepad/resources/gtk/menus-common.ui:267
 msgid "To _Lowercase"
@@ -1335,7 +1335,7 @@ msgstr "Ad litterās m_inusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:268
 msgid "Change the case of the selection to lowercase"
-msgstr "Mūta litterās sēlēctiōnīs ad litterās minusculās"
+msgstr "Mūtā litterās sēlēctiōnis in litterās minusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:272
 msgid "To _Uppercase"
@@ -1343,15 +1343,15 @@ msgstr "Ad Litterās _Maiusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:273
 msgid "Change the case of the selection to uppercase"
-msgstr "Mūta litterās sēlēctiōnīs ad litterās maiusculās"
+msgstr "Mūtā litterās sēlēctiōnis in litterās maiusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:277
 msgid "To _Title Case"
-msgstr "Ad Prīmam Litteram Cuiusque Verbī Maiusculam"
+msgstr "Ad _prīmās litterās maiusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:278
 msgid "Change the case of the selection to title case"
-msgstr "Mūtā textum sēlēctum ut singula verba ā litterā maiusculā incipiant."
+msgstr "Mūtā textum sēlēctum ut singula verba ā litterā maiusculā incipiant"
 
 #: mousepad/resources/gtk/menus-common.ui:282
 msgid "To _Opposite Case"
@@ -1363,11 +1363,11 @@ msgstr "Commūtā litterās maiusculās et minusculās"
 
 #: mousepad/resources/gtk/menus-common.ui:289
 msgid "_Tabs to Spaces"
-msgstr "_Lingulae ad Spatiōs"
+msgstr "_Tabulātiōnēs in spatia"
 
 #: mousepad/resources/gtk/menus-common.ui:290
 msgid "Convert all tabs to spaces in the selection or document"
-msgstr "Mūtā omnēs tabulās ad spatiōs in sēlēctiō aut documentō"
+msgstr "Mūtā omnēs tabulātiōnēs in spatia in sēlēctiōne aut documentō"
 
 #: mousepad/resources/gtk/menus-common.ui:294
 msgid "_Leading Spaces to Tabs"
@@ -1376,23 +1376,23 @@ msgstr "_Spatia initiālia in tabulātiōnēs"
 #: mousepad/resources/gtk/menus-common.ui:295
 msgid ""
 "Convert all the leading spaces to tabs in the selected line(s) or document"
-msgstr ""
+msgstr "Mūtā omnia spatia initiālia in tabulātiōnēs in līneīs sēlēctīs aut documentō"
 
 #: mousepad/resources/gtk/menus-common.ui:301
 msgid "St_rip Trailing Spaces"
-msgstr ""
+msgstr "_Removē omnia spatia in fīne līneārum"
 
 #: mousepad/resources/gtk/menus-common.ui:302
 msgid "Remove all the trailing spaces from the selected line(s) or document"
-msgstr ""
+msgstr "Removē omnia spatia in fīne līneārum sēlēctārum aut documentī"
 
 #: mousepad/resources/gtk/menus-common.ui:308
 msgid "_Transpose"
-msgstr ""
+msgstr "_Trānspōne"
 
 #: mousepad/resources/gtk/menus-common.ui:309
 msgid "Reverse the order of something"
-msgstr ""
+msgstr "Inverte ōrdinem reī"
 
 #: mousepad/resources/gtk/menus-common.ui:315
 msgid "_Move"
@@ -1400,71 +1400,71 @@ msgstr "_Movē"
 
 #: mousepad/resources/gtk/menus-common.ui:316
 msgid "Move content in different ways"
-msgstr ""
+msgstr "Movē contenta variīs modīs"
 
 #: mousepad/resources/gtk/menus-common.ui:318
 msgid "One Line _Up"
-msgstr ""
+msgstr "Ūnā līneā _sūrsum"
 
 #: mousepad/resources/gtk/menus-common.ui:319
 msgid "Move lines one line up"
-msgstr ""
+msgstr "Movē līneās ūnā līneā sūrsum"
 
 #: mousepad/resources/gtk/menus-common.ui:323
 msgid "One Line _Down"
-msgstr ""
+msgstr "Ūnā līneā _dēorsum"
 
 #: mousepad/resources/gtk/menus-common.ui:324
 msgid "Move lines one line down"
-msgstr ""
+msgstr "Movē līneās ūnā līneā dēorsum"
 
 #: mousepad/resources/gtk/menus-common.ui:328
 msgid "One Word _Left"
-msgstr ""
+msgstr "Ūnō verbō ad _sinistram"
 
 #: mousepad/resources/gtk/menus-common.ui:329
 msgid "Move words one word left"
-msgstr ""
+msgstr "Movē verba ūnō verbō ad sinistram"
 
 #: mousepad/resources/gtk/menus-common.ui:333
 msgid "One Word _Right"
-msgstr ""
+msgstr "Ūnō verbō ad _dextram"
 
 #: mousepad/resources/gtk/menus-common.ui:334
 msgid "Move words one word right"
-msgstr ""
+msgstr "Movē verba ūnō verbō ad dextram"
 
 #: mousepad/resources/gtk/menus-common.ui:339
 msgid "Dup_licate Line / Selection"
-msgstr ""
+msgstr "Dup_licā līneam / sēlēctiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:340
 msgid "Duplicate the current line or selection"
-msgstr ""
+msgstr "Duplicā praesentem līneam aut sēlēctiōnem"
 
 #: mousepad/resources/gtk/menus-common.ui:344
 msgid "_Increase Indent"
-msgstr ""
+msgstr "_Augē spatium initiāle"
 
 #: mousepad/resources/gtk/menus-common.ui:345
 msgid "Increase the indentation of the selection or current line"
-msgstr ""
+msgstr "Augē spatium initiāle textūs sēlēctī vel līneae praesentis"
 
 #: mousepad/resources/gtk/menus-common.ui:350
 msgid "_Decrease Indent"
-msgstr ""
+msgstr "_Minue spatium initiāle"
 
 #: mousepad/resources/gtk/menus-common.ui:351
 msgid "Decrease the indentation of the selection or current line"
-msgstr ""
+msgstr "Minue spatium initiāle textūs sēlēctī vel līneae praesentis"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:13
 msgid "Insert Tabs"
-msgstr "Īnsere lingulās"
+msgstr "Īnsere tabulātiōnēs"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:16
 msgid "Insert Spaces"
-msgstr "Īnsere spatiōs"
+msgstr "Īnsere spatia"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:39
 msgid "Never"
@@ -1476,7 +1476,7 @@ msgstr "Prīma pressiō clāvis"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:47
 msgid "Second key press"
-msgstr "Secundaa pressiō clāvis"
+msgstr "Secunda pressiō clāvis"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:51
 msgid "Always"
@@ -1488,15 +1488,15 @@ msgstr "numquam"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:93
 msgid "after a crash"
-msgstr ""
+msgstr "post cāsum"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:97
 msgid "unsaved documents"
-msgstr ""
+msgstr "nōn servāta documenta"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:101
 msgid "saved documents"
-msgstr ""
+msgstr "servāta documenta"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:105
 msgid "always"
@@ -1539,7 +1539,7 @@ msgstr "Trahe et dīmitte"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:184
 msgid "Dialog"
-msgstr "Dialogum"
+msgstr "Dialogus"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:199
 msgid "Icons Only"
@@ -1551,39 +1551,39 @@ msgstr "Textus tantum"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:207
 msgid "Text Below Icons"
-msgstr ""
+msgstr "Textus sub īcōnibus"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:211
 msgid "Text Beside Icons"
-msgstr ""
+msgstr "Textus iuxtā īcōnēs"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:258
 msgid "Display whitespace"
-msgstr ""
+msgstr "Ostende spatia vacua"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:272
 msgid "Display line endings"
-msgstr ""
+msgstr "Ostende fīnēs līneārum"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:290
 msgid "Long line margin at column:"
-msgstr ""
+msgstr "Margō līneae longae in columnā:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:341
 msgid "Highlight current line"
-msgstr ""
+msgstr "Illūstrā praesentem līneam"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:355
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Illūstrā parenthesēs congruentēs"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:369
 msgid "Wrap long lines"
-msgstr ""
+msgstr "Permitte līneās longās ad sequentem līneam trānsīre"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:386
 msgid "<b>Display</b>"
-msgstr ""
+msgstr "<b>Aspectus</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:414
 msgid "Use system monospace font"
@@ -1595,7 +1595,7 @@ msgstr "<b>Typus</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:489
 msgid "<b>Color Scheme</b>"
-msgstr "<b>Thēma Cōlōrum</b>"
+msgstr "<b>Thēma colōrum</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:505
 msgid "View"
@@ -1603,15 +1603,15 @@ msgstr "Aspectus"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:537
 msgid "Tab width:"
-msgstr "Lātitūdō tabulae:"
+msgstr "Lātitūdō tabulātiōnis:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:548
 msgid "Tab mode:"
-msgstr "Modus Lātitūdōnīs:"
+msgstr "Modus tabulātiōnis:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:590
 msgid "Enable automatic indentation"
-msgstr "ermitte spatia initiālia automāticē addī"
+msgstr "Permitte spatia initiālia automāticē addī"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:607
 msgid "<b>Indentation</b>"
@@ -1619,11 +1619,11 @@ msgstr "<b>Spatium initiāle</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:634
 msgid "Tab: Indent selection (Shift+Tab: Unindent)"
-msgstr "Tabula: Sēlēctiō Spatiī initiāle"
+msgstr "Tab: Augē spatium initiāle sēlēctiōnis (Shift+Tab: minue)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:637
 msgid "Indent/unindent the currently selected text or the current line"
-msgstr "Amplificā aut minue spatium initiāle textūs sēlēctī aut līneae praesentis"
+msgstr "Augē aut minue spatium initiāle textūs sēlēctī aut līneae praesentis"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:656
 msgid "Backspace: Delete indent spaces as tabs"
@@ -1648,31 +1648,31 @@ msgstr "Ōrnāmenta ā cliente facta (applicātiō iterum incipienda est)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:777
 msgid "Show full filename in title bar"
-msgstr "Ostende plenum nōmen plicae in titlō saeptum"
+msgstr "Ostende plēnum nōmen plicae in saeptō titulī"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:791
 msgid "Show application name in title bar"
-msgstr "Ostende nōmen applicātiōnis in titlō saeptō"
+msgstr "Ostende nōmen applicātiōnis in saeptō titulī"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:805
 msgid "Remember window size"
-msgstr "Memento magnitūdinō fenestrae"
+msgstr "Mementō magnitūdinis fenestrae"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:819
 msgid "Remember window position"
-msgstr "Memento positiō fenestrae"
+msgstr "Mementō positiōnis fenestrae"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:833
 msgid "Remember window state"
-msgstr "Memento Status fenestrae"
+msgstr "Mementō statūs fenestrae"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:850
 msgid "<b>General</b>"
-msgstr "<b>Generālis</b>"
+msgstr "<b>Generālēs</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:878
 msgid "Show toolbar"
-msgstr "Ōrdinā saeptum īnstrūmentōrum"
+msgstr "Ostende saeptum īnstrūmentōrum"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:894
 msgid "Style:"
@@ -1680,7 +1680,7 @@ msgstr "Forma:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:906
 msgid "Icon Size:"
-msgstr "Magnitūdō īconis:"
+msgstr "Magnitūdō īcōnis:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:955
 msgid "<b>Toolbar</b>"
@@ -1688,11 +1688,11 @@ msgstr "<b>Saeptum īnstrūmentōrum</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:982
 msgid "Always show tabs even with one file"
-msgstr "Semper ostende lingulās, etiam cum ūnā plicā."
+msgstr "Semper ostende lingulās, etiam cum ūnā plicā"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:996
 msgid "Expand tabs to fill available space"
-msgstr "Amplificā lingulās ut omne spatium quod adest impleant."
+msgstr "Amplificā lingulās ut omne spatium quod adest impleant"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1010
 msgid "Cycled notebook tab switching"
@@ -1716,11 +1716,11 @@ msgstr "Fac ut nova līnea in fīne plicae adsit"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1138
 msgid "Make a copy with '~' suffix"
-msgstr "Duplica cum suffīxō '~'"
+msgstr "Duplicā plicam cum suffīxō '~'"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1155
 msgid "<b>File Saving</b>"
-msgstr "<b>Plica Servātiō<b>"
+msgstr "<b>Servātiō plicārum</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1188
 msgid "Session restore:"
@@ -1730,7 +1730,7 @@ msgstr "Restitue sessiōnem:"
 msgid ""
 "When \"unsaved documents\" or \"always\" is selected, Mousepad won't ask for"
 " saving modified documents when quitting"
-msgstr "Cum \"nōn servatum documentum\" aut \"semper\" sēlēcta est, Mousepad nōn rogabit si mutātiōna documenta servas dum exis"
+msgstr "Cum optiō \"nōn servāta documenta\" aut \"semper\" sēlēcta est, Mousepad tē nōn rogābit num documenta mūtāta servāre velīs cum exīs"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1233
 msgid "Recent file menu length:"
@@ -1738,11 +1738,11 @@ msgstr "Numerus plicārum recentium in indice:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1245
 msgid "'0' disables and wipes recent history"
-msgstr "'0' vetat historiam recentem servārī eamque dēlet."
+msgstr "'0' vetat historiam recentem servārī eamque dēlet"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1260
 msgid "Search history size:"
-msgstr "Magnitūdō Quaestiōnīs historiae:"
+msgstr "Magnitūdō historiae quaesītiōnis:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1295
 msgid "<b>History</b>"
@@ -1758,7 +1758,7 @@ msgstr "Relectiō automātica"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1378
 msgid "Default encoding:"
-msgstr "Praeferentia Cōdificātiō:"
+msgstr "Cōdificātiō praedēsignāta:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1417
 msgid "<b>Miscellaneous</b>"
@@ -1770,7 +1770,7 @@ msgstr "Plica"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1463
 msgid "Plugins"
-msgstr "Insertae"
+msgstr "Īnserta"
 
 #: plugins/gspell-plugin/mousepad-plugin-gspell.c:46
 msgid "Spell Checking"
@@ -1790,17 +1790,17 @@ msgstr "Praedēsignāta lingua:"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:46
 msgid "Shortcuts Editor"
-msgstr "Ēditōrium compendiōrum"
+msgstr "Ēditōrium compendiōrum clāviātūrae"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:47
 msgid ""
 "The shortcuts editor is available here as a popover or as a dialog below the"
 " preferences in the menu bar."
-msgstr "Ēditōrium compendiōrum hīc patet in fenestellā emergente aut in dialōgō sub praeferentiīs in saeptō indicum."
+msgstr "Ēditōrium compendiōrum hīc patet in fenestellā emergente aut in dialogō sub optiōnibus in saeptō indicum."
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
 msgid "Application"
-msgstr "Applicatiō"
+msgstr "Applicātiō"
 
 #. pack frames
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:258
@@ -1809,7 +1809,7 @@ msgstr "Saeptum indicum"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:259
 msgid "Preferences Dialog"
-msgstr "Dialōgus praeferentiārum"
+msgstr "Dialogus optiōnum"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:260
 msgid "Miscellaneous"
@@ -1826,7 +1826,7 @@ msgstr "Compendia..."
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:644
 msgid "Show the shortcuts dialog"
-msgstr "Ostende diologum compendiae"
+msgstr "Ostende dialogum compendiōrum"
 
 #: org.xfce.mousepad.desktop.in:4 org.xfce.mousepad.appdata.xml.in:7
 msgid "Mousepad"
@@ -1838,23 +1838,23 @@ msgstr "Simplex ēditōrium textūs"
 
 #: org.xfce.mousepad.desktop.in:6
 msgid "Text Editor"
-msgstr "Editorium Textūs"
+msgstr "Ēditōrium textūs"
 
 #: org.xfce.mousepad.desktop.in:15
 msgid "Edit;Text;Simple;XFCE;Lightweight;Fast;"
-msgstr "Ēdere;Textus;Simplex;XFCE;Levis;Celer;"
+msgstr "Mūtā;Textus;Simplex;XFCE;Levis;Celer;"
 
 #: org.xfce.mousepad-settings.desktop.in:4
 msgid "Text Editor Settings"
-msgstr "Optionēs Ēditōriī Textūs"
+msgstr "Optiōnēs ēditōriī textūs"
 
 #: org.xfce.mousepad-settings.desktop.in:5
 msgid "Configure the Mousepad text editor"
-msgstr "Confīgurā editōrium textūs Mousepad"
+msgstr "Ōrdinā ēditōrium textūs Mousepad"
 
 #: org.xfce.mousepad-settings.desktop.in:11
 msgid "Text;Editor;Mousepad;Preferences;Settings;Configure;"
-msgstr "Textus;Ēditōrium;Mousepad;Praeferentiae;Optiōnēs;Ōrdinā;"
+msgstr "Textus;Ēditōrium;Mousepad;Optiōnēs;Ōrdinā;"
 
 #: org.xfce.mousepad.appdata.xml.in:11
 msgid ""
@@ -1873,7 +1873,7 @@ msgstr "Sed novissimās facultātēs GTK adhibēre conāmur. Sī GTK in novā ve
 
 #: org.xfce.mousepad.appdata.xml.in:36
 msgid "The Mousepad developers"
-msgstr "Grex prōgrammātōrum Mousepad"
+msgstr "Grex programmātōrum Mousepad"
 
 #. SECURITY:
 #. - A normal active user can run mousepad without elevated rights. They
