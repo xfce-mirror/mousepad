@@ -1,3 +1,40 @@
+0.7.1 (2026-12-22)
+=====
+- build: Bump min required versions
+- I18n: Update po/LINGUAS list
+- Set prgname after --help contents is generated
+- Add screenshot for flathub to the repository
+- Improve file equality check using realpath
+- I18n: Update po/LINGUAS list
+- Update required packages and fix obsolete links
+- gobject-linter: Fix use_clear_functions
+- Toggle highlight when searching in selection
+- Do not clear textview selection if search-in-selection is enabled
+- I18n: Update po/LINGUAS list
+- Remove G_GNUC_CONST
+- gobject-linter: Fix use_clear_functions
+- cppcheck: Fix leakNoVarFunctionCall
+- cppcheck: Fix clarifyCondition
+- cppcheck: Fix deallocuse
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix invalidFunctionArgBool
+- cppcheck: Fix unreadVariable
+- history: Make warning about orphans more informative
+- gobject_linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix use_clear_functions
+- Cleanup and formatting
+- Fix some memory leaks
+- I18n: Update po/LINGUAS list
+- Use symbolic icon for close tab
+- Start the search after current selection
+- view: Do not insert eol if already present at the end of buffer
+- Translation Updates:
+  Basque, Chinese (China), Czech, Dutch, Georgian, Greek, Italian,
+  Kazakh, Korean, Lao, Latin, Latvian, Portuguese, Romanian, Russian,
+  Slovak, Slovenian, Turkish
+
 0.7.0 (2026-03-02)
 =====
 - build: Rename POTFILES.in to POTFILES
