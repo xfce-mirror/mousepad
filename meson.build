@@ -27,7 +27,7 @@ dependency_versions = {
   'polkit': '>= 0.102',
 
   'gspell': '>= 1.6.0',
-  'libxfce4ui': '>= 4.17.5',
+  'libxfce4ui': '>= 4.18.0',
 }
 
 glib = dependency('glib-2.0', version: dependency_versions['glib'])
